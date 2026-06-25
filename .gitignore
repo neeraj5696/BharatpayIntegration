@@ -1,0 +1,66 @@
+# ============================================================
+# BharatpayIntegration - .gitignore
+# ============================================================
+
+# ─── Dependencies ───────────────────────────────────────────
+node_modules/
+**/node_modules/
+
+# ─── Build Artifacts ────────────────────────────────────────
+dist/
+dist-ssr/
+**/dist/
+build/
+
+# ─── Environment / Secrets ──────────────────────────────────
+.env
+.env.*
+!.env.example
+env/
+
+# ─── Logs ───────────────────────────────────────────────────
+logs/
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Runtime State Files ────────────────────────────────────
+sync_state.json
+**/sync_state.json
+
+# ─── Output / Generated Files (large binaries, installers) ──
+output/
+
+# ─── Executables & Binaries ─────────────────────────────────
+nssm.exe
+*.exe
+*.msi
+
+# ─── Installer Scripts Output ───────────────────────────────
+*.iss.bak
+
+# ─── OS & Editor Files ──────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── TypeScript Cache ────────────────────────────────────────
+*.tsbuildinfo
+
+# ─── Local Config ────────────────────────────────────────────
+*.local
+
+# ─── Optional: Large Doc Files (uncomment if not needed in repo)
+# *.docx
+# *.pdf
